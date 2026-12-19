@@ -1,0 +1,11 @@
+code,location_id,note
+AM-ER,city:yerevan,City aggregate of the air monitoring report
+AM-SH.city.gyumri,city:gyumri,City aggregate of the air monitoring report
+AM-LO.city.vanadzor,city:vanadzor,City aggregate of the air monitoring report
+AM-LO.city.alaverdi,city:alaverdi,City aggregate of the air monitoring report
+AM-KT.city.hrazdan,city:hrazdan,City aggregate of the air monitoring report
+AM-AR.city.ararat,city:ararat,City aggregate of the air monitoring report
+AM-KT.city.tsaghkadzor,city:tsaghkadzor,City aggregate of the air monitoring report
+AM-SU.city.kapan,city:kapan,City aggregate of the air monitoring report
+AM-SU.city.kajaran,city:kajaran,City aggregate of the air monitoring report
+AM-KT.city.charentsavan,city:charentsavan,City aggregate of the air monitoring report

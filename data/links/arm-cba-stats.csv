@@ -1,0 +1,25 @@
+code,geography_code,relation,note
+AM,AM,same,
+AM-ER,YER,same,
+AM-ER.district.kentron,YER_CENTER,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.arabkir,YER_NORTH,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.davtashen,YER_NORTH,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.kanaker-zeytun,YER_NORTH,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.avan,YER_EAST,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.nor-nork,YER_EAST,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.nork-marash,YER_EAST,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.erebuni,YER_SOUTH,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.nubarashen,YER_SOUTH,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.shengavit,YER_SOUTH,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.ajapnyak,YER_WEST,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-ER.district.malatia-sebastia,YER_WEST,part_of_stratum,"Price-index stratum of 1-3 districts (methodology, appendix A map); the stratum value is not the district's"
+AM-AG,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-AR,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-AV,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-GR,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-KT,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-LO,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-SH,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-SU,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-VD,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes
+AM-TV,OUTSIDE_YEREVAN,part_of_stratum,One stratum for all ten marzes

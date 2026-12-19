@@ -1,0 +1,7 @@
+source_id,repository,object,snapshot,used_for
+arm-statistics,https://github.com/opendataam/arm-statistics,series/territories.toml,014a628 (2026-12-18),"Codes, types, names, other spellings, city to community and region links (seed of territories.csv and alt_names.csv)"
+arm-property-reports,https://github.com/opendataam/arm-property-reports,data/dimensions/geography.csv,5d892af (2026-12-18),links/arm-property-reports.csv
+arm-cba-stats,https://github.com/opendataam/arm-cba-stats,property.dim_series; map in appendix A of vendor/arm-cba-propmon/data/raw/files/methodology_en.pdf,f3ec43c (2026-12-18),links/arm-cba-stats.csv
+arm-budget-reports,https://github.com/opendataam/arm-budget-reports,dim_community and v_community_transfer_annual (budget years 2023-2027),84a18f3 (2026-12-18),links/arm-budget-reports.csv; evidence for data/events.csv
+arm-tax-major,https://github.com/opendataam/arm-tax-major,taxpayer locations as curated in arm-dataarmenia tools/extract_tax_major.py (CURATED_SETTLEMENT_MARZ),arm-dataarmenia 9f2d272 (2026-12-19),links/arm-tax-major.csv
+arm-meteomonitoring-reports,https://meteomonitoring.am/web/information-platform/publications,city aggregates of air-2024.pdf as curated in arm-dataarmenia tools/extract_meteomonitoring.py (CITIES),arm-dataarmenia 9f2d272 (2026-12-19),links/arm-meteomonitoring-reports.csv

@@ -1,0 +1,99 @@
+code,lang,name,source
+AM,hy,ՀՀ,arm-statistics
+AM,hy,ՀՀ-ում,arm-statistics
+AM,hy,Հայաստան,arm-statistics
+AM,hy,ՀՀ ընդամենը,arm-statistics
+AM,hy,Ընդամենը ՀՀ,arm-statistics
+AM,ru,РА,arm-statistics
+AM,ru,Армения,arm-statistics
+AM,ru,Всего по республике,arm-statistics
+AM,en,RA,arm-statistics
+AM,en,Armenia,arm-statistics
+AM,en,The Republic of Armenia,arm-statistics
+AM,en,Total RA,arm-statistics
+AM,en,RA total,arm-statistics
+AM-ER,hy,Երևան քաղաք,arm-statistics
+AM-ER,en,Yerevan city,arm-statistics
+AM-ER,ru,город Ереван,arm-statistics
+AM-AG,ru,Арагацотнская область,arm-statistics
+AM-AR,ru,Араратская область,arm-statistics
+AM-AV,ru,Армавирская область,arm-statistics
+AM-GR,en,Gegharqunik,arm-statistics
+AM-GR,en,Gegharkunik,arm-statistics
+AM-GR,ru,Гегаркуникская область,arm-statistics
+AM-GR,ru,Гехаркуник,arm-statistics
+AM-KT,en,Kotayq,arm-statistics
+AM-KT,ru,Котайкская область,arm-statistics
+AM-LO,ru,Лорийская область,arm-statistics
+AM-SH,ru,Ширакская область,arm-statistics
+AM-SU,en,Syuniq,arm-statistics
+AM-SU,ru,Сюникская область,arm-statistics
+AM-VD,en,Vayots dzor,arm-statistics
+AM-VD,en,Vayotz Dzor,arm-statistics
+AM-VD,ru,Вайоцдзорская область,arm-statistics
+AM-VD,ru,Вайоц-Дзор,arm-statistics
+AM-TV,ru,Тавушская область,arm-statistics
+AM-ER.district.ajapnyak,en,Achapnyak,arm-statistics
+AM-ER.district.davtashen,hy,Դավիթաշեն,arm-statistics
+AM-ER.district.malatia-sebastia,en,Malatia Sebastia,arm-statistics
+AM-ER.district.nor-nork,en,Nor Norq,arm-statistics
+AM-ER.district.nork-marash,en,Norq-Marash,arm-statistics
+AM-ER.district.kanaker-zeytun,en,Qanaqer-Zeytun,arm-statistics
+AM-ER.district.kanaker-zeytun,en,Kanaker Zeytun,arm-statistics
+AM-AV.city.vagharshapat,hy,Էջմիածին,arm-statistics
+AM-AV.city.vagharshapat,en,Echmiadzin,arm-statistics
+AM-AV.city.vagharshapat,en,Etchmiadzin,arm-statistics
+AM-AV.city.vagharshapat,en,Ejmiatsin,arm-statistics
+AM-AV.city.vagharshapat,ru,Эчмиадзин,arm-statistics
+AM-AV.city.metsamor,en,Methsamor,arm-statistics
+AM-AV.region.baghramyan,en,Bagramyan,arm-statistics
+AM-AV.region.ejmiatsin,hy,Էջմիածնի,arm-statistics
+AM-AV.region.ejmiatsin,en,Echmiadzin,arm-statistics
+AM-AV.region.ejmiatsin,en,Etchmiadzin,arm-statistics
+AM-AV.community.baghramyan,en,Bagramyan,arm-statistics
+AM-AV.community.parakar,en,Paraqar,arm-statistics
+AM-GR.city.chambarak,en,Jambarak,arm-statistics
+AM-GR.region.chambarak,hy,Կրասնոսելսկ,arm-statistics
+AM-GR.region.chambarak,en,Krasnoselsk,arm-statistics
+AM-GR.region.chambarak,ru,Красносельск,arm-statistics
+AM-GR.region.chambarak,en,Jambarak,arm-statistics
+AM-GR.community.chambarak,en,Jambarak,arm-statistics
+AM-LO.region.gugark,en,Gugarq,arm-statistics
+AM-LO.community.lori-berd,hy,Լոռի-Բերդ,arm-statistics
+AM-LO.community.lori-berd,en,Lori-Berd,arm-statistics
+AM-KT.city.hrazdan,en,Hrazdan town,arm-statistics
+AM-KT.city.nor-hachn,hy,Նոր Հաճըն,arm-statistics
+AM-KT.city.nor-hachn,hy,Նոր-Հաճն,arm-statistics
+AM-KT.city.nor-hachn,ru,Нор-Ачин,arm-statistics
+AM-KT.city.nor-hachn,ru,Нор Ачин,arm-statistics
+AM-KT.city.nor-hachn,en,Nor-Hachn,arm-statistics
+AM-KT.city.yeghvard,en,Eghvard,arm-statistics
+AM-KT.region.kotayk,en,Kotayq,arm-statistics
+AM-KT.community.nor-hachn,hy,Նոր Հաճըն,arm-statistics
+AM-KT.community.nor-hachn,hy,Նոր-Հաճն,arm-statistics
+AM-KT.community.nor-hachn,ru,Нор-Ачин,arm-statistics
+AM-KT.community.nor-hachn,ru,Нор Ачин,arm-statistics
+AM-KT.community.nor-hachn,en,Nor-Hachn,arm-statistics
+AM-KT.community.akunk,en,Akunq,arm-statistics
+AM-KT.community.jrvezh,en,Jrvej,arm-statistics
+AM-SH.region.ashotsk,en,Ashotsq,arm-statistics
+AM-SH.community.ashotsk,en,Ashotsq,arm-statistics
+AM-SU.city.kajaran,en,Qajaran,arm-statistics
+AM-SU.community.kajaran,en,Qajaran,arm-statistics
+AM-VD.city.yeghegnadzor,en,Eghegnadzor,arm-statistics
+AM-VD.city.vayk,en,Vayq,arm-statistics
+AM-VD.region.vayk,en,Vayq,arm-statistics
+AM-VD.region.yeghegnadzor,en,Eghegnadzor,arm-statistics
+AM-VD.community.yeghegnadzor,en,Eghegnadzor,arm-statistics
+AM-VD.community.vayk,en,Vayq,arm-statistics
+AM-VD.community.yeghegis,en,Eghegis,arm-statistics
+AM-TV.city.ijevan,hy,Ւջևան,arm-statistics
+AM-TV.region.tavush,hy,Տաուշ,arm-statistics
+AM-TV.region.tavush,en,Taush,arm-statistics
+AM-ER.district.kanaker-zeytun,en,Kanaker-Zeitun,arm-property-reports
+AM-VD.city.yeghegnadzor,ru,Егегнадзор,arm-property-reports
+AM-KT.community.nairi,hy,Եղվարդ,arm-budget-reports
+AM-KT.community.nairi,ru,Егвард,arm-budget-reports
+AM-ER.district.davtashen,hy,Դավիտաշեն,arm-tax-major
+AM-SH.city.artik,hy,Արտիկ,arm-tax-major
+AM-AV.city.metsamor,hy,Մեցամոր,arm-tax-major

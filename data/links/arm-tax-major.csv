@@ -1,0 +1,77 @@
+code,label_hy,status,note
+AM-ER.district.kentron,ԿԵՆՏՐՈՆ,linked,
+AM-ER.district.arabkir,ԱՐԱԲԿԻՐ,linked,
+AM-ER.district.malatia-sebastia,ՄԱԼԱԹԻԱ-ՍԵԲԱՍՏԻԱ,linked,
+AM-ER.district.shengavit,ՇԵՆԳԱՎԻԹ,linked,
+AM-ER.district.avan,ԱՎԱՆ,linked,
+AM-ER.district.nor-nork,ՆՈՐ ՆՈՐՔ,linked,
+AM-ER.district.nork-marash,ՆՈՐՔ-ՄԱՐԱՇ,linked,
+AM-ER.district.kanaker-zeytun,ՔԱՆԱՔԵՌ-ԶԵՅԹՈՒՆ,linked,
+AM-ER.district.ajapnyak,ԱՋԱՓՆՅԱԿ,linked,
+AM-ER.district.erebuni,ԷՐԵԲՈՒՆԻ,linked,
+AM-ER.district.davtashen,ԴԱՎԻՏԱՇԵՆ,linked,
+AM-ER.district.nubarashen,ՆՈՒԲԱՐԱՇԵՆ,linked,
+AM-KT.city.abovyan,ԱԲՈՎՅԱՆ,linked,
+AM-KT.city.hrazdan,ՀՐԱԶԴԱՆ,linked,
+AM-KT.city.charentsavan,ՉԱՐԵՆՑԱՎԱՆ,linked,
+AM-KT.city.yeghvard,ԵՂՎԱՐԴ,linked,
+,ԱՌԻՆՋ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ԲԱԼԱՀՈՎԻՏ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+AM-KT.city.byureghavan,ԲՅՈՒՐԵՂԱՎԱՆ,linked,
+AM-KT.city.nor-hachn,ՆՈՐ ՀԱՃՆ,linked,
+AM-KT.city.nor-hachn,ՆՈՐ-ՀԱՃԸՆ,linked,
+AM-KT.community.jrvezh,ՋՐՎԵԺ,linked_community_centre,The village that gives its name to the community
+AM-KT.community.arzni,ԱՐԶՆԻ,linked_community_centre,The village that gives its name to the community
+AM-KT.city.tsaghkadzor,ԾԱՂԿԱՁՈՐ,linked,
+,ՄԵՂՐԱՁՈՐ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ՆՈՐ ԳԵՂԻ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ՆՈՐԱԿԵՐՏ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ՁՈՐԱՂԲՅՈՒՐ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ՔԱՍԱԽ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ՎԵՐԻՆ ՊՏՂՆԻ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+,ԶՈՎՈՒՆԻ,unmapped,Village or settlement of AM-KT; no village-to-community table yet
+AM-SH.city.gyumri,ԳՅՈՒՄՐԻ,linked,
+AM-SH.city.artik,ԱՐՏԻԿ,linked,
+AM-SH.community.akhuryan,ԱԽՈՒՐՅԱՆ,linked_community_centre,The village that gives its name to the community
+AM-LO.city.vanadzor,ՎԱՆԱՁՈՐ,linked,
+AM-LO.city.tashir,ՏԱՇԻՐ,linked,
+AM-LO.city.spitak,ՍՊԻՏԱԿ,linked,
+AM-LO.city.akhtala,ԱԽԹԱԼԱ,linked,
+AM-LO.city.alaverdi,ԱԼԱՎԵՐԴԻ,linked,
+AM-LO.city.stepanavan,ՍՏԵՓԱՆԱՎԱՆ,linked,
+,ԹԵՂՈՒՏ,unmapped,Village or settlement of AM-LO; no village-to-community table yet
+AM-SU.city.kapan,ԿԱՊԱՆ,linked,
+AM-SU.city.kajaran,ՔԱՋԱՐԱՆ,linked,
+AM-SU.city.goris,ԳՈՐԻՍ,linked,
+AM-SU.city.meghri,ՄԵՂՐԻ,linked,
+AM-SU.city.sisian,ՍԻՍԻԱՆ,linked,
+,ՍԻՊԱՆԻԿ,unmapped,Village or settlement of AM-SU; no village-to-community table yet
+AM-GR.city.sevan,ՍԵՎԱՆ,linked,
+AM-GR.city.gavar,ԳԱՎԱՌ,linked,
+,ՆՈՐԱՏՈՒՍ,unmapped,Village or settlement of AM-GR; no village-to-community table yet
+AM-AV.city.vagharshapat,ՎԱՂԱՐՇԱՊԱՏ,linked,
+AM-AV.city.vagharshapat,ՎԱՂԱՐՇԱՊԱՏ (ԷՋՄԻԱԾԻՆ),linked,
+AM-AV.city.vagharshapat,ԷՋՄԻԱԾԻՆ,linked,
+AM-AV.city.metsamor,ՄԵՑԱՄՈՐ,linked,
+AM-AV.community.parakar,ՓԱՐԱՔԱՐ,linked_community_centre,The village that gives its name to the community
+,ՄՐԳԱՆՈՒՇ,unmapped,Village or settlement of AM-AV; no village-to-community table yet
+AM-AR.city.masis,ՄԱՍԻՍ,linked,
+AM-AR.city.artashat,ԱՐՏԱՇԱՏ,linked,
+AM-AR.city.vedi,ՎԵԴԻ,linked,
+,ԱՐԳԱՎԱՆԴ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+,ԱՐՄԱՇ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+,ՄՈՒՍԱԼԵՌ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+,ԱՅՆԹԱՊ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+,ԱՅՆԹԱՓ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+,ՄԽՉՅԱՆ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+,ՎԵՐԻՆ ԱՐՏԱՇԱՏ,unmapped,Village or settlement of AM-AR; no village-to-community table yet
+AM-AG.city.ashtarak,ԱՇՏԱՐԱԿ,linked,
+AM-AG.city.aparan,ԱՊԱՐԱՆ,linked,
+,ՆԵՐՔԻՆ ԲԱԶՄԱԲԵՐԴ,unmapped,Village or settlement of AM-AG; no village-to-community table yet
+AM-TV.city.dilijan,ԴԻԼԻՋԱՆ,linked,
+AM-TV.city.berd,ԲԵՐԴ,linked,
+AM-TV.city.noyemberyan,ՆՈՅԵՄԲԵՐՅԱՆ,linked,
+,ՀԱՂԱՐԾԻՆ,unmapped,Village or settlement of AM-TV; no village-to-community table yet
+,ՉՈՐԱԹԱՆ,unmapped,Village or settlement of AM-TV; no village-to-community table yet
+AM-VD.city.vayk,ՎԱՅՔ,linked,
+AM-VD.city.jermuk,ՋԵՐՄՈՒԿ,linked,

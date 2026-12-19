@@ -1,0 +1,180 @@
+code,type,marz,parent,community,region,slug,name_hy,name_ru,name_en,iso_code,is_marz_center,status,valid_from,valid_to,successor,note
+AM,country,,,,,am,Հայաստանի Հանրապետություն,Республика Армения,Republic of Armenia,,false,active,,,,
+AM-ER,capital,AM-ER,AM,,,er,Երևան,Ереван,Yerevan,AM-ER,false,active,,,,
+AM-AG,marz,AM-AG,AM,,,ag,Արագածոտն,Арагацотн,Aragatsotn,AM-AG,false,active,,,,
+AM-AR,marz,AM-AR,AM,,,ar,Արարատ,Арарат,Ararat,AM-AR,false,active,,,,
+AM-AV,marz,AM-AV,AM,,,av,Արմավիր,Армавир,Armavir,AM-AV,false,active,,,,
+AM-GR,marz,AM-GR,AM,,,gr,Գեղարքունիք,Гегаркуник,Gegharkunik,AM-GR,false,active,,,,
+AM-KT,marz,AM-KT,AM,,,kt,Կոտայք,Котайк,Kotayk,AM-KT,false,active,,,,
+AM-LO,marz,AM-LO,AM,,,lo,Լոռի,Лори,Lori,AM-LO,false,active,,,,
+AM-SH,marz,AM-SH,AM,,,sh,Շիրակ,Ширак,Shirak,AM-SH,false,active,,,,
+AM-SU,marz,AM-SU,AM,,,su,Սյունիք,Сюник,Syunik,AM-SU,false,active,,,,
+AM-VD,marz,AM-VD,AM,,,vd,Վայոց ձոր,Вайоц Дзор,Vayots Dzor,AM-VD,false,active,,,,
+AM-TV,marz,AM-TV,AM,,,tv,Տավուշ,Тавуш,Tavush,AM-TV,false,active,,,,
+AM-ER.district.ajapnyak,yerevan_district,AM-ER,AM-ER,,,ajapnyak,Աջափնյակ,Аджапняк,Ajapnyak,,false,active,,,,
+AM-ER.district.avan,yerevan_district,AM-ER,AM-ER,,,avan,Ավան,Аван,Avan,,false,active,,,,
+AM-ER.district.arabkir,yerevan_district,AM-ER,AM-ER,,,arabkir,Արաբկիր,Арабкир,Arabkir,,false,active,,,,
+AM-ER.district.davtashen,yerevan_district,AM-ER,AM-ER,,,davtashen,Դավթաշեն,Давташен,Davtashen,,false,active,,,,
+AM-ER.district.erebuni,yerevan_district,AM-ER,AM-ER,,,erebuni,Էրեբունի,Эребуни,Erebuni,,false,active,,,,
+AM-ER.district.kentron,yerevan_district,AM-ER,AM-ER,,,kentron,Կենտրոն,Кентрон,Kentron,,false,active,,,,
+AM-ER.district.malatia-sebastia,yerevan_district,AM-ER,AM-ER,,,malatia-sebastia,Մալաթիա-Սեբաստիա,Малатия-Себастия,Malatia-Sebastia,,false,active,,,,
+AM-ER.district.nor-nork,yerevan_district,AM-ER,AM-ER,,,nor-nork,Նոր Նորք,Нор Норк,Nor Nork,,false,active,,,,
+AM-ER.district.nork-marash,yerevan_district,AM-ER,AM-ER,,,nork-marash,Նորք-Մարաշ,Норк-Мараш,Nork-Marash,,false,active,,,,
+AM-ER.district.nubarashen,yerevan_district,AM-ER,AM-ER,,,nubarashen,Նուբարաշեն,Нубарашен,Nubarashen,,false,active,,,,
+AM-ER.district.shengavit,yerevan_district,AM-ER,AM-ER,,,shengavit,Շենգավիթ,Шенгавит,Shengavit,,false,active,,,,
+AM-ER.district.kanaker-zeytun,yerevan_district,AM-ER,AM-ER,,,kanaker-zeytun,Քանաքեռ-Զեյթուն,Канакер-Зейтун,Kanaker-Zeytun,,false,active,,,,
+AM-AG.city.ashtarak,city,AM-AG,AM-AG,AM-AG.community.ashtarak,AM-AG.region.ashtarak,ashtarak,Աշտարակ,Аштарак,Ashtarak,,true,active,,,,
+AM-AG.city.aparan,city,AM-AG,AM-AG,AM-AG.community.aparan,AM-AG.region.aparan,aparan,Ապարան,Апаран,Aparan,,false,active,,,,
+AM-AG.city.talin,city,AM-AG,AM-AG,AM-AG.community.talin,AM-AG.region.talin,talin,Թալին,Талин,Talin,,false,active,,,,
+AM-AG.region.aparan,region,AM-AG,AM-AG,,,aparan,Ապարան,Апаран,Aparan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AG.region.aragats,region,AM-AG,AM-AG,,,aragats,Արագած,Арагац,Aragats,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AG.region.ashtarak,region,AM-AG,AM-AG,,,ashtarak,Աշտարակ,Аштарак,Ashtarak,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AG.region.talin,region,AM-AG,AM-AG,,,talin,Թալին,Талин,Talin,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AG.community.ashtarak,community,AM-AG,AM-AG,,,ashtarak,Աշտարակ,Аштарак,Ashtarak,,false,active,,,,
+AM-AG.community.aparan,community,AM-AG,AM-AG,,,aparan,Ապարան,Апаран,Aparan,,false,active,,,,
+AM-AG.community.talin,community,AM-AG,AM-AG,,,talin,Թալին,Талин,Talin,,false,active,,,,
+AM-AG.community.alagyaz,community,AM-AG,AM-AG,,,alagyaz,Ալագյազ,Алагяз,Alagyaz,,false,active,,,,
+AM-AG.community.metsadzor,community,AM-AG,AM-AG,,,metsadzor,Մեծաձոր,Мецадзор,Metsadzor,,false,active,,,,
+AM-AG.community.arevut,community,AM-AG,AM-AG,,,arevut,Արևուտ,Аревут,Arevut,,false,active,,,,
+AM-AG.community.tsaghkahovit,community,AM-AG,AM-AG,,,tsaghkahovit,Ծաղկահովիտ,Цахкаовит,Tsaghkahovit,,false,active,,,,
+AM-AG.community.shamiram,community,AM-AG,AM-AG,,,shamiram,Շամիրամ,Шамирам,Shamiram,,false,active,,,,
+AM-AR.city.artashat,city,AM-AR,AM-AR,AM-AR.community.artashat,AM-AR.region.artashat,artashat,Արտաշատ,Арташат,Artashat,,true,active,,,,
+AM-AR.city.ararat,city,AM-AR,AM-AR,AM-AR.community.ararat,AM-AR.region.ararat,ararat,Արարատ,Арарат,Ararat,,false,active,,,,
+AM-AR.city.masis,city,AM-AR,AM-AR,AM-AR.community.masis,AM-AR.region.masis,masis,Մասիս,Масис,Masis,,false,active,,,,
+AM-AR.city.vedi,city,AM-AR,AM-AR,AM-AR.community.vedi,AM-AR.region.ararat,vedi,Վեդի,Веди,Vedi,,false,active,,,,
+AM-AR.region.ararat,region,AM-AR,AM-AR,,,ararat,Արարատ,Арарат,Ararat,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AR.region.artashat,region,AM-AR,AM-AR,,,artashat,Արտաշատ,Арташат,Artashat,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AR.region.masis,region,AM-AR,AM-AR,,,masis,Մասիս,Масис,Masis,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AR.community.artashat,community,AM-AR,AM-AR,,,artashat,Արտաշատ,Арташат,Artashat,,false,active,,,,
+AM-AR.community.ararat,community,AM-AR,AM-AR,,,ararat,Արարատ,Арарат,Ararat,,false,active,,,,
+AM-AR.community.masis,community,AM-AR,AM-AR,,,masis,Մասիս,Масис,Masis,,false,active,,,,
+AM-AR.community.vedi,community,AM-AR,AM-AR,,,vedi,Վեդի,Веди,Vedi,,false,active,,,,
+AM-AR.community.verin-dvin,community,AM-AR,AM-AR,,,verin-dvin,Վերին Դվին,Верин Двин,Verin Dvin,,false,active,,,,
+AM-AV.city.armavir,city,AM-AV,AM-AV,AM-AV.community.armavir,AM-AV.region.armavir,armavir,Արմավիր,Армавир,Armavir,,true,active,,,,
+AM-AV.city.vagharshapat,city,AM-AV,AM-AV,AM-AV.community.vagharshapat,AM-AV.region.ejmiatsin,vagharshapat,Վաղարշապատ,Вагаршапат,Vagharshapat,,false,active,,,,
+AM-AV.city.metsamor,city,AM-AV,AM-AV,AM-AV.community.metsamor,AM-AV.region.armavir,metsamor,Մեծամոր,Мецамор,Metsamor,,false,active,,,,
+AM-AV.region.armavir,region,AM-AV,AM-AV,,,armavir,Արմավիր,Армавир,Armavir,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AV.region.baghramyan,region,AM-AV,AM-AV,,,baghramyan,Բաղրամյան,Баграмян,Baghramyan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AV.region.ejmiatsin,region,AM-AV,AM-AV,,,ejmiatsin,Էջմիածին,Эчмиадзин,Ejmiatsin,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-AV.community.armavir,community,AM-AV,AM-AV,,,armavir,Արմավիր,Армавир,Armavir,,false,active,,,,
+AM-AV.community.vagharshapat,community,AM-AV,AM-AV,,,vagharshapat,Վաղարշապատ,Вагаршапат,Vagharshapat,,false,active,,,,
+AM-AV.community.metsamor,community,AM-AV,AM-AV,,,metsamor,Մեծամոր,Мецамор,Metsamor,,false,active,,,,
+AM-AV.community.baghramyan,community,AM-AV,AM-AV,,,baghramyan,Բաղրամյան,Баграмян,Baghramyan,,false,active,,,,
+AM-AV.community.araks,community,AM-AV,AM-AV,,,araks,Արաքս,Аракс,Araks,,false,active,,,,
+AM-AV.community.khoy,community,AM-AV,AM-AV,,,khoy,Խոյ,Хой,Khoy,,false,abolished,,2025-11-16,AM-AV.community.vagharshapat,Joined Vagharshapat; the enlarged community elected its council on 16.11.2025
+AM-AV.community.parakar,community,AM-AV,AM-AV,,,parakar,Փարաքար,Паракар,Parakar,,false,active,,,,
+AM-AV.community.ferik,community,AM-AV,AM-AV,,,ferik,Ֆերիկ,Ферик,Ferik,,false,active,,,,
+AM-GR.city.gavar,city,AM-GR,AM-GR,AM-GR.community.gavar,AM-GR.region.gavar,gavar,Գավառ,Гавар,Gavar,,true,active,,,,
+AM-GR.city.sevan,city,AM-GR,AM-GR,AM-GR.community.sevan,AM-GR.region.sevan,sevan,Սևան,Севан,Sevan,,false,active,,,,
+AM-GR.city.martuni,city,AM-GR,AM-GR,AM-GR.community.martuni,AM-GR.region.martuni,martuni,Մարտունի,Мартуни,Martuni,,false,active,,,,
+AM-GR.city.vardenis,city,AM-GR,AM-GR,AM-GR.community.vardenis,AM-GR.region.vardenis,vardenis,Վարդենիս,Варденис,Vardenis,,false,active,,,,
+AM-GR.city.chambarak,city,AM-GR,AM-GR,AM-GR.community.chambarak,AM-GR.region.chambarak,chambarak,Ճամբարակ,Чамбарак,Chambarak,,false,active,,,,
+AM-GR.region.gavar,region,AM-GR,AM-GR,,,gavar,Գավառ,Гавар,Gavar,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-GR.region.chambarak,region,AM-GR,AM-GR,,,chambarak,Ճամբարակ,Чамбарак,Chambarak,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-GR.region.martuni,region,AM-GR,AM-GR,,,martuni,Մարտունի,Мартуни,Martuni,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-GR.region.sevan,region,AM-GR,AM-GR,,,sevan,Սևան,Севан,Sevan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-GR.region.vardenis,region,AM-GR,AM-GR,,,vardenis,Վարդենիս,Варденис,Vardenis,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-GR.community.gavar,community,AM-GR,AM-GR,,,gavar,Գավառ,Гавар,Gavar,,false,active,,,,
+AM-GR.community.chambarak,community,AM-GR,AM-GR,,,chambarak,Ճամբարակ,Чамбарак,Chambarak,,false,active,,,,
+AM-GR.community.martuni,community,AM-GR,AM-GR,,,martuni,Մարտունի,Мартуни,Martuni,,false,active,,,,
+AM-GR.community.sevan,community,AM-GR,AM-GR,,,sevan,Սևան,Севан,Sevan,,false,active,,,,
+AM-GR.community.vardenis,community,AM-GR,AM-GR,,,vardenis,Վարդենիս,Варденис,Vardenis,,false,active,,,,
+AM-LO.city.vanadzor,city,AM-LO,AM-LO,AM-LO.community.vanadzor,,vanadzor,Վանաձոր,Ванадзор,Vanadzor,,true,active,,,,
+AM-LO.city.alaverdi,city,AM-LO,AM-LO,AM-LO.community.alaverdi,AM-LO.region.tumanyan,alaverdi,Ալավերդի,Алаверди,Alaverdi,,false,active,,,,
+AM-LO.city.akhtala,city,AM-LO,AM-LO,AM-LO.community.alaverdi,AM-LO.region.tumanyan,akhtala,Ախթալա,Ахтала,Akhtala,,false,active,,,,
+AM-LO.city.shamlugh,city,AM-LO,AM-LO,AM-LO.community.alaverdi,AM-LO.region.tumanyan,shamlugh,Շամլուղ,Шамлуг,Shamlugh,,false,active,,,,
+AM-LO.city.tumanyan,city,AM-LO,AM-LO,AM-LO.community.tumanyan,AM-LO.region.tumanyan,tumanyan,Թումանյան,Туманян,Tumanyan,,false,active,,,,
+AM-LO.city.spitak,city,AM-LO,AM-LO,AM-LO.community.spitak,AM-LO.region.spitak,spitak,Սպիտակ,Спитак,Spitak,,false,active,,,,
+AM-LO.city.stepanavan,city,AM-LO,AM-LO,AM-LO.community.stepanavan,AM-LO.region.stepanavan,stepanavan,Ստեփանավան,Степанаван,Stepanavan,,false,active,,,,
+AM-LO.city.tashir,city,AM-LO,AM-LO,AM-LO.community.tashir,AM-LO.region.tashir,tashir,Տաշիր,Ташир,Tashir,,false,active,,,,
+AM-LO.region.gugark,region,AM-LO,AM-LO,,,gugark,Գուգարք,Гугарк,Gugark,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-LO.region.spitak,region,AM-LO,AM-LO,,,spitak,Սպիտակ,Спитак,Spitak,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-LO.region.stepanavan,region,AM-LO,AM-LO,,,stepanavan,Ստեփանավան,Степанаван,Stepanavan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-LO.region.tashir,region,AM-LO,AM-LO,,,tashir,Տաշիր,Ташир,Tashir,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-LO.region.tumanyan,region,AM-LO,AM-LO,,,tumanyan,Թումանյան,Туманян,Tumanyan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-LO.community.vanadzor,community,AM-LO,AM-LO,,,vanadzor,Վանաձոր,Ванадзор,Vanadzor,,false,active,,,,
+AM-LO.community.alaverdi,community,AM-LO,AM-LO,,,alaverdi,Ալավերդի,Алаверди,Alaverdi,,false,active,,,,
+AM-LO.community.tumanyan,community,AM-LO,AM-LO,,,tumanyan,Թումանյան,Туманян,Tumanyan,,false,active,,,,
+AM-LO.community.spitak,community,AM-LO,AM-LO,,,spitak,Սպիտակ,Спитак,Spitak,,false,active,,,,
+AM-LO.community.stepanavan,community,AM-LO,AM-LO,,,stepanavan,Ստեփանավան,Степанаван,Stepanavan,,false,active,,,,
+AM-LO.community.tashir,community,AM-LO,AM-LO,,,tashir,Տաշիր,Ташир,Tashir,,false,active,,,,
+AM-LO.community.gyulagarak,community,AM-LO,AM-LO,,,gyulagarak,Գյուլագարակ,Гюлагарак,Gyulagarak,,false,active,,,,
+AM-LO.community.lermontovo,community,AM-LO,AM-LO,,,lermontovo,Լերմոնտովո,Лермонтово,Lermontovo,,false,active,,,,
+AM-LO.community.lori-berd,community,AM-LO,AM-LO,,,lori-berd,Լոռի Բերդ,Лори Берд,Lori Berd,,false,active,,,,
+AM-LO.community.pambak,community,AM-LO,AM-LO,,,pambak,Փամբակ,Памбак,Pambak,,false,active,,,,
+AM-LO.community.fioletovo,community,AM-LO,AM-LO,,,fioletovo,Ֆիոլետովո,Фиолетово,Fioletovo,,false,active,,,,
+AM-KT.city.hrazdan,city,AM-KT,AM-KT,AM-KT.community.hrazdan,AM-KT.region.hrazdan,hrazdan,Հրազդան,Раздан,Hrazdan,,true,active,,,,
+AM-KT.city.abovyan,city,AM-KT,AM-KT,AM-KT.community.abovyan,AM-KT.region.kotayk,abovyan,Աբովյան,Абовян,Abovyan,,false,active,,,,
+AM-KT.city.byureghavan,city,AM-KT,AM-KT,AM-KT.community.byureghavan,AM-KT.region.kotayk,byureghavan,Բյուրեղավան,Бюрегаван,Byureghavan,,false,active,,,,
+AM-KT.city.charentsavan,city,AM-KT,AM-KT,AM-KT.community.charentsavan,AM-KT.region.hrazdan,charentsavan,Չարենցավան,Чаренцаван,Charentsavan,,false,active,,,,
+AM-KT.city.nor-hachn,city,AM-KT,AM-KT,AM-KT.community.nor-hachn,AM-KT.region.nairi,nor-hachn,Նոր Հաճն,Нор Ачн,Nor Hachn,,false,active,,,,
+AM-KT.city.tsaghkadzor,city,AM-KT,AM-KT,AM-KT.community.tsaghkadzor,AM-KT.region.hrazdan,tsaghkadzor,Ծաղկաձոր,Цахкадзор,Tsaghkadzor,,false,active,,,,
+AM-KT.city.yeghvard,city,AM-KT,AM-KT,AM-KT.community.nairi,AM-KT.region.nairi,yeghvard,Եղվարդ,Егвард,Yeghvard,,false,active,,,,
+AM-KT.region.hrazdan,region,AM-KT,AM-KT,,,hrazdan,Հրազդան,Раздан,Hrazdan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-KT.region.kotayk,region,AM-KT,AM-KT,,,kotayk,Կոտայք,Котайк,Kotayk,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-KT.region.nairi,region,AM-KT,AM-KT,,,nairi,Նաիրի,Наири,Nairi,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-KT.community.hrazdan,community,AM-KT,AM-KT,,,hrazdan,Հրազդան,Раздан,Hrazdan,,false,active,,,,
+AM-KT.community.abovyan,community,AM-KT,AM-KT,,,abovyan,Աբովյան,Абовян,Abovyan,,false,active,,,,
+AM-KT.community.byureghavan,community,AM-KT,AM-KT,,,byureghavan,Բյուրեղավան,Бюрегаван,Byureghavan,,false,active,,,,
+AM-KT.community.nairi,community,AM-KT,AM-KT,,,nairi,Նաիրի,Наири,Nairi,,false,active,,,,
+AM-KT.community.tsaghkadzor,community,AM-KT,AM-KT,,,tsaghkadzor,Ծաղկաձոր,Цахкадзор,Tsaghkadzor,,false,active,,,,
+AM-KT.community.nor-hachn,community,AM-KT,AM-KT,,,nor-hachn,Նոր Հաճն,Нор Ачн,Nor Hachn,,false,active,,,,
+AM-KT.community.charentsavan,community,AM-KT,AM-KT,,,charentsavan,Չարենցավան,Чаренцаван,Charentsavan,,false,active,,,,
+AM-KT.community.akunk,community,AM-KT,AM-KT,,,akunk,Ակունք,Акунк,Akunk,,false,active,,,,
+AM-KT.community.arzni,community,AM-KT,AM-KT,,,arzni,Արզնի,Арзни,Arzni,,false,active,,,,
+AM-KT.community.garni,community,AM-KT,AM-KT,,,garni,Գառնի,Гарни,Garni,,false,active,,,,
+AM-KT.community.jrvezh,community,AM-KT,AM-KT,,,jrvezh,Ջրվեժ,Джрвеж,Jrvezh,,false,active,,,,
+AM-SH.city.gyumri,city,AM-SH,AM-SH,AM-SH.community.gyumri,,gyumri,Գյումրի,Гюмри,Gyumri,,true,active,,,,
+AM-SH.city.artik,city,AM-SH,AM-SH,AM-SH.community.artik,AM-SH.region.artik,artik,Արթիկ,Артик,Artik,,false,active,,,,
+AM-SH.city.maralik,city,AM-SH,AM-SH,AM-SH.community.ani,AM-SH.region.ani,maralik,Մարալիկ,Маралик,Maralik,,false,active,,,,
+AM-SH.region.akhuryan,region,AM-SH,AM-SH,,,akhuryan,Ախուրյան,Ахурян,Akhuryan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SH.region.amasia,region,AM-SH,AM-SH,,,amasia,Ամասիա,Амасия,Amasia,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SH.region.ani,region,AM-SH,AM-SH,,,ani,Անի,Ани,Ani,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SH.region.artik,region,AM-SH,AM-SH,,,artik,Արթիկ,Артик,Artik,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SH.region.ashotsk,region,AM-SH,AM-SH,,,ashotsk,Աշոցք,Ашоцк,Ashotsk,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SH.community.gyumri,community,AM-SH,AM-SH,,,gyumri,Գյումրի,Гюмри,Gyumri,,false,active,,,,
+AM-SH.community.artik,community,AM-SH,AM-SH,,,artik,Արթիկ,Артик,Artik,,false,active,,,,
+AM-SH.community.ani,community,AM-SH,AM-SH,,,ani,Անի,Ани,Ani,,false,active,,,,
+AM-SH.community.akhuryan,community,AM-SH,AM-SH,,,akhuryan,Ախուրյան,Ахурян,Akhuryan,,false,active,,,,
+AM-SH.community.amasia,community,AM-SH,AM-SH,,,amasia,Ամասիա,Амасия,Amasia,,false,active,,,,
+AM-SH.community.ashotsk,community,AM-SH,AM-SH,,,ashotsk,Աշոցք,Ашоцк,Ashotsk,,false,active,,,,
+AM-SU.city.kapan,city,AM-SU,AM-SU,AM-SU.community.kapan,AM-SU.region.kapan,kapan,Կապան,Капан,Kapan,,true,active,,,,
+AM-SU.city.goris,city,AM-SU,AM-SU,AM-SU.community.goris,AM-SU.region.goris,goris,Գորիս,Горис,Goris,,false,active,,,,
+AM-SU.city.sisian,city,AM-SU,AM-SU,AM-SU.community.sisian,AM-SU.region.sisian,sisian,Սիսիան,Сисиан,Sisian,,false,active,,,,
+AM-SU.city.meghri,city,AM-SU,AM-SU,AM-SU.community.meghri,AM-SU.region.meghri,meghri,Մեղրի,Мегри,Meghri,,false,active,,,,
+AM-SU.city.agarak,city,AM-SU,AM-SU,AM-SU.community.meghri,AM-SU.region.meghri,agarak,Ագարակ,Агарак,Agarak,,false,active,,,,
+AM-SU.city.dastakert,city,AM-SU,AM-SU,AM-SU.community.sisian,AM-SU.region.sisian,dastakert,Դաստակերտ,Дастакерт,Dastakert,,false,active,,,,
+AM-SU.city.kajaran,city,AM-SU,AM-SU,AM-SU.community.kajaran,AM-SU.region.kapan,kajaran,Քաջարան,Каджаран,Kajaran,,false,active,,,,
+AM-SU.region.goris,region,AM-SU,AM-SU,,,goris,Գորիս,Горис,Goris,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SU.region.kapan,region,AM-SU,AM-SU,,,kapan,Կապան,Капан,Kapan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SU.region.meghri,region,AM-SU,AM-SU,,,meghri,Մեղրի,Мегри,Meghri,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SU.region.sisian,region,AM-SU,AM-SU,,,sisian,Սիսիան,Сисиан,Sisian,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-SU.community.kapan,community,AM-SU,AM-SU,,,kapan,Կապան,Капан,Kapan,,false,active,,,,
+AM-SU.community.goris,community,AM-SU,AM-SU,,,goris,Գորիս,Горис,Goris,,false,active,,,,
+AM-SU.community.meghri,community,AM-SU,AM-SU,,,meghri,Մեղրի,Мегри,Meghri,,false,active,,,,
+AM-SU.community.sisian,community,AM-SU,AM-SU,,,sisian,Սիսիան,Сисиан,Sisian,,false,active,,,,
+AM-SU.community.kajaran,community,AM-SU,AM-SU,,,kajaran,Քաջարան,Каджаран,Kajaran,,false,active,,,,
+AM-SU.community.tatev,community,AM-SU,AM-SU,,,tatev,Տաթև,Татев,Tatev,,false,active,,,,
+AM-SU.community.tegh,community,AM-SU,AM-SU,,,tegh,Տեղ,Тех,Tegh,,false,active,,,,
+AM-VD.city.yeghegnadzor,city,AM-VD,AM-VD,AM-VD.community.yeghegnadzor,AM-VD.region.yeghegnadzor,yeghegnadzor,Եղեգնաձոր,Ехегнадзор,Yeghegnadzor,,true,active,,,,
+AM-VD.city.vayk,city,AM-VD,AM-VD,AM-VD.community.vayk,AM-VD.region.vayk,vayk,Վայք,Вайк,Vayk,,false,active,,,,
+AM-VD.city.jermuk,city,AM-VD,AM-VD,AM-VD.community.jermuk,AM-VD.region.vayk,jermuk,Ջերմուկ,Джермук,Jermuk,,false,active,,,,
+AM-VD.region.vayk,region,AM-VD,AM-VD,,,vayk,Վայք,Вайк,Vayk,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-VD.region.yeghegnadzor,region,AM-VD,AM-VD,,,yeghegnadzor,Եղեգնաձոր,Ехегнадзор,Yeghegnadzor,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-VD.community.yeghegnadzor,community,AM-VD,AM-VD,,,yeghegnadzor,Եղեգնաձոր,Ехегнадзор,Yeghegnadzor,,false,active,,,,
+AM-VD.community.jermuk,community,AM-VD,AM-VD,,,jermuk,Ջերմուկ,Джермук,Jermuk,,false,active,,,,
+AM-VD.community.vayk,community,AM-VD,AM-VD,,,vayk,Վայք,Вайк,Vayk,,false,active,,,,
+AM-VD.community.areni,community,AM-VD,AM-VD,,,areni,Արենի,Арени,Areni,,false,active,,,,
+AM-VD.community.yeghegis,community,AM-VD,AM-VD,,,yeghegis,Եղեգիս,Ехегис,Yeghegis,,false,active,,,,
+AM-TV.city.ijevan,city,AM-TV,AM-TV,AM-TV.community.ijevan,AM-TV.region.ijevan,ijevan,Իջևան,Иджеван,Ijevan,,true,active,,,,
+AM-TV.city.dilijan,city,AM-TV,AM-TV,AM-TV.community.dilijan,AM-TV.region.ijevan,dilijan,Դիլիջան,Дилижан,Dilijan,,false,active,,,,
+AM-TV.city.berd,city,AM-TV,AM-TV,AM-TV.community.berd,AM-TV.region.tavush,berd,Բերդ,Берд,Berd,,false,active,,,,
+AM-TV.city.noyemberyan,city,AM-TV,AM-TV,AM-TV.community.noyemberyan,AM-TV.region.noyemberyan,noyemberyan,Նոյեմբերյան,Ноемберян,Noyemberyan,,false,active,,,,
+AM-TV.city.ayrum,city,AM-TV,AM-TV,AM-TV.community.noyemberyan,AM-TV.region.noyemberyan,ayrum,Այրում,Айрум,Ayrum,,false,active,,,,
+AM-TV.region.ijevan,region,AM-TV,AM-TV,,,ijevan,Իջևան,Иджеван,Ijevan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-TV.region.noyemberyan,region,AM-TV,AM-TV,,,noyemberyan,Նոյեմբերյան,Ноемберян,Noyemberyan,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-TV.region.tavush,region,AM-TV,AM-TV,,,tavush,Տավուշ,Тавуш,Tavush,,false,historical,,,,Pre-reform statistical region (տարածաշրջան); series end in 2022
+AM-TV.community.ijevan,community,AM-TV,AM-TV,,,ijevan,Իջևան,Иджеван,Ijevan,,false,active,,,,
+AM-TV.community.berd,community,AM-TV,AM-TV,,,berd,Բերդ,Берд,Berd,,false,active,,,,
+AM-TV.community.dilijan,community,AM-TV,AM-TV,,,dilijan,Դիլիջան,Дилижан,Dilijan,,false,active,,,,
+AM-TV.community.noyemberyan,community,AM-TV,AM-TV,,,noyemberyan,Նոյեմբերյան,Ноемберян,Noyemberyan,,false,active,,,,
