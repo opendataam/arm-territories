@@ -1,0 +1,14 @@
+code,district_code,note
+AM-ER,municipality,"The municipality itself, without the administrative districts"
+AM-ER.district.ajapnyak,ajapnyak,
+AM-ER.district.avan,avan,
+AM-ER.district.arabkir,arabkir,
+AM-ER.district.davtashen,davtashen,
+AM-ER.district.erebuni,erebuni,
+AM-ER.district.kentron,kentron,
+AM-ER.district.malatia-sebastia,malatia_sebastia,
+AM-ER.district.nork-marash,nork_marash,
+AM-ER.district.nor-nork,nor_nork,
+AM-ER.district.nubarashen,nubarashen,
+AM-ER.district.shengavit,shengavit,
+AM-ER.district.kanaker-zeytun,kanaker_zeytun,

@@ -5,3 +5,5 @@ arm-cba-stats,https://github.com/opendataam/arm-cba-stats,property.dim_series; m
 arm-budget-reports,https://github.com/opendataam/arm-budget-reports,dim_community and v_community_transfer_annual (budget years 2023-2027),84a18f3 (2026-12-18),links/arm-budget-reports.csv; evidence for data/events.csv
 arm-tax-major,https://github.com/opendataam/arm-tax-major,taxpayer locations as curated in arm-dataarmenia tools/extract_tax_major.py (CURATED_SETTLEMENT_MARZ),arm-dataarmenia 9f2d272 (2026-12-19),links/arm-tax-major.csv
 arm-meteomonitoring-reports,https://meteomonitoring.am/web/information-platform/publications,city aggregates of air-2024.pdf as curated in arm-dataarmenia tools/extract_meteomonitoring.py (CITIES),arm-dataarmenia 9f2d272 (2026-12-19),links/arm-meteomonitoring-reports.csv
+arm-statbank-db,https://github.com/opendataam/arm-statbank-db,"dimension_values of tables PS-hs-bn20 (administrative regions of Yerevan) and PS-hs-bn09 (urban areas)",bb3d51e (2026-12-08),links/arm-statbank-db.csv
+arm-yerevan-budget,https://github.com/opendataam/arm-yerevan-budget,dim_district,b1caec3 (2026-11-07),links/arm-yerevan-budget.csv

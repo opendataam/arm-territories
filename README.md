@@ -53,6 +53,8 @@ Links:
 | `links/arm-budget-reports.csv` | `community_id` of the state-budget transfers, budget years 2023–2027 | 1:1 per year; Nairi appears as "Yeghvard" in 2023–2025 |
 | `links/arm-tax-major.csv` | Location of large taxpayers as published by the State Revenue Committee | Districts, cities, and villages that give their name to a community; other villages stay unlinked |
 | `links/arm-meteomonitoring-reports.csv` | City aggregates of the air-monitoring report | 1:1 |
+| `links/arm-statbank-db.csv` | Armenian labels of the dimensions "administrative regions" (Yerevan) and "urban areas" of Armstat's Statbank tables | 1:1 for the 12 districts, 48 cities and Yerevan; Statbank writes "Նոր - Նորք", "Նոր-Հաճն" |
+| `links/arm-yerevan-budget.csv` | `district_code` of the Yerevan city budget | 1:1 for the 12 districts; `municipality` is the city hall without the districts |
 
 The codes are those of [`arm-statistics`](https://github.com/opendataam/arm-statistics) (`series/territories.toml`),
 from which the directory was seeded: Armstat series link to it without a mapping table.
@@ -126,6 +128,8 @@ takes effect, not from a draft budget.
 [arm-cba-stats](https://github.com/opendataam/arm-cba-stats) ·
 [arm-budget-reports](https://github.com/opendataam/arm-budget-reports) ·
 [arm-tax-major](https://github.com/opendataam/arm-tax-major) ·
+[arm-statbank-db](https://github.com/opendataam/arm-statbank-db) ·
+[arm-yerevan-budget](https://github.com/opendataam/arm-yerevan-budget) ·
 [arm-meteomonitoring-reports](https://meteomonitoring.am/web/information-platform/publications) ·
 [Data Armenia](https://github.com/opendataam/arm-dataarmenia) (profiles of districts, communities and cities)
 

@@ -162,6 +162,12 @@ def run(d: Directory) -> tuple[list[str], list[str]]:
                 err(f"links/arm-budget-reports: {t['code']} has {ys[y]} budget rows for {y}, expected {want}")
     if Counter(r["community_id"] for r in mf).most_common(1)[0][1] > 1:
         err("links/arm-budget-reports: a community_id is linked twice")
+    # Statbank names every district and city once; the Yerevan budget every district once
+    for name, types in (("arm-statbank-db", ("yerevan_district", "city")), ("arm-yerevan-budget", ("yerevan_district",))):
+        linked = Counter(r["code"] for r in d.links.get(name, []))
+        for t in d.of_type(*types):
+            if linked[t["code"]] != 1:
+                err(f"links/{name}: {t['code']} linked {linked[t['code']]} times, expected once")
     tm = d.links.get("arm-tax-major", [])
     unmapped = [r["label_hy"] for r in tm if not r["code"]]
     if unmapped:

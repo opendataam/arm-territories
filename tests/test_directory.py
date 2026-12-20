@@ -48,3 +48,13 @@ def test_source_spellings_are_alt_names(d):
     assert "Kanaker-Zeitun" in d.names("AM-ER.district.kanaker-zeytun")
     assert "Егегнадзор" in d.names("AM-VD.city.yeghegnadzor")
     assert "Եղվարդ" in d.names("AM-KT.community.nairi")
+
+
+def test_statbank_and_yerevan_budget_links(d):
+    sb = {r["label_hy"]: r["code"] for r in d.links["arm-statbank-db"]}
+    assert sb["Նոր - Նորք"] == "AM-ER.district.nor-nork"
+    assert sb["Նոր-Հաճն"] == "AM-KT.city.nor-hachn"
+    assert len(sb) == 61  # 12 districts, 48 cities and Yerevan
+    yb = {r["district_code"]: r["code"] for r in d.links["arm-yerevan-budget"]}
+    assert yb["kanaker_zeytun"] == "AM-ER.district.kanaker-zeytun"
+    assert yb["municipality"] == "AM-ER"
