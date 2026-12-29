@@ -54,6 +54,7 @@
 | `links/arm-meteomonitoring-reports.csv` | Городские итоги доклада о мониторинге воздуха | 1:1 |
 | `links/arm-statbank-db.csv` | Армянские подписи измерений «административные районы» (Ереван) и «городские поселения» в таблицах Statbank Армстата | 1:1 для 12 районов, 48 городов и Еревана; Statbank пишет «Նոր - Նորք», «Նոր-Հաճն» |
 | `links/arm-yerevan-budget.csv` | `district_code` бюджета города Еревана | 1:1 для 12 районов; `municipality` — мэрия без районов |
+| `links/arm-reg-budgets.csv` | `community_id` отчётов о бюджетах общин, которые публикуют администрации марзов | Каждая община хотя бы один раз; Ани записана также как «Маралик», Наири — как «Егвард» (одна из сторон бюджета), Хой — до 2025 года |
 
 Коды — те же, что у [`arm-statistics`](https://github.com/opendataam/arm-statistics) (`series/territories.toml`),
 с которого справочник начат: ряды Армстата связываются с ним без таблицы соответствия.
@@ -135,6 +136,7 @@ make build     # dist/ (нужен duckdb; его даёт `uv run --with duckdb
 [arm-tax-major](https://github.com/opendataam/arm-tax-major) ·
 [arm-statbank-db](https://github.com/opendataam/arm-statbank-db) ·
 [arm-yerevan-budget](https://github.com/opendataam/arm-yerevan-budget) ·
+[arm-reg-budgets](https://github.com/opendataam/arm-reg-budgets) ·
 [arm-meteomonitoring-reports](https://meteomonitoring.am/web/information-platform/publications) ·
 [Data Armenia](https://github.com/opendataam/arm-dataarmenia) (профили районов, общин и городов)
 

@@ -58,3 +58,10 @@ def test_statbank_and_yerevan_budget_links(d):
     yb = {r["district_code"]: r["code"] for r in d.links["arm-yerevan-budget"]}
     assert yb["kanaker_zeytun"] == "AM-ER.district.kanaker-zeytun"
     assert yb["municipality"] == "AM-ER"
+
+
+def test_region_budget_links(d):
+    rb = {r["community_id"]: r["code"] for r in d.links["arm-reg-budgets"]}
+    assert len(rb) == 72 and len(set(rb.values())) == 70  # every community, Ani and Nairi under two names
+    assert rb["AM-SH.maralik"] == rb["AM-SH.ani"] == "AM-SH.community.ani"
+    assert rb["AM-KT.yeghvard"] == rb["AM-KT.nairi"] == "AM-KT.community.nairi"
