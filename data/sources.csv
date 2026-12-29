@@ -7,3 +7,4 @@ arm-tax-major,https://github.com/opendataam/arm-tax-major,taxpayer locations as 
 arm-meteomonitoring-reports,https://meteomonitoring.am/web/information-platform/publications,city aggregates of air-2024.pdf as curated in arm-dataarmenia tools/extract_meteomonitoring.py (CITIES),arm-dataarmenia 9f2d272 (2026-12-19),links/arm-meteomonitoring-reports.csv
 arm-statbank-db,https://github.com/opendataam/arm-statbank-db,"dimension_values of tables PS-hs-bn20 (administrative regions of Yerevan) and PS-hs-bn09 (urban areas)",bb3d51e (2026-12-08),links/arm-statbank-db.csv
 arm-yerevan-budget,https://github.com/opendataam/arm-yerevan-budget,dim_district,b1caec3 (2026-11-07),links/arm-yerevan-budget.csv
+arm-reg-budgets,https://github.com/opendataam/arm-reg-budgets,dim_community and fact_community_execution,375a9a8 (2026-12-29),links/arm-reg-budgets.csv

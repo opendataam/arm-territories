@@ -168,6 +168,15 @@ def run(d: Directory) -> tuple[list[str], list[str]]:
         for t in d.of_type(*types):
             if linked[t["code"]] != 1:
                 err(f"links/{name}: {t['code']} linked {linked[t['code']]} times, expected once")
+    # the reports of the marzes name every community; some stand under two ids, no id stands for two communities
+    rb = d.links.get("arm-reg-budgets", [])
+    if rb:
+        linked = {r["code"] for r in rb}
+        for t in d.of_type("community"):
+            if t["code"] not in linked:
+                err(f"links/arm-reg-budgets: {t['code']} is not linked")
+        if Counter(r["community_id"] for r in rb).most_common(1)[0][1] > 1:
+            err("links/arm-reg-budgets: a community_id is linked twice")
     tm = d.links.get("arm-tax-major", [])
     unmapped = [r["label_hy"] for r in tm if not r["code"]]
     if unmapped:

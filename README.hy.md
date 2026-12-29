@@ -55,6 +55,7 @@
 | `links/arm-meteomonitoring-reports.csv` | Օդի մոնիտորինգի զեկույցի քաղաքային ամփոփումներ | 1:1 |
 | `links/arm-statbank-db.csv` | Վիճակագրական կոմիտեի Statbank աղյուսակների «վարչական շրջաններ» (Երևան) և «քաղաքային բնակավայրեր» չափումների հայերեն պիտակները | 1:1՝ 12 շրջանների, 48 քաղաքների և Երևանի համար․ Statbank-ը գրում է «Նոր - Նորք», «Նոր-Հաճն» |
 | `links/arm-yerevan-budget.csv` | Երևան քաղաքի բյուջեի `district_code` | 1:1՝ 12 շրջանների համար․ `municipality`-ն քաղաքապետարանն է՝ առանց շրջանների |
+| `links/arm-reg-budgets.csv` | Մարզպետարանների հրապարակած համայնքային բյուջեների հաշվետվությունների `community_id` | Յուրաքանչյուր համայնք՝ առնվազն մեկ անգամ․ Անին հանդիպում է նաև «Մարալիկ», իսկ Նաիրին՝ «Եղվարդ» անվամբ (բյուջեի մեկ կողմը), Խոյը՝ մինչև 2025 թվականը |
 
 Ծածկագրերը նույնն են, ինչ [`arm-statistics`](https://github.com/opendataam/arm-statistics)-ում
 (`series/territories.toml`), որից սկսվել է տեղեկատուն․ Վիճակագրական կոմիտեի շարքերը կապվում են դրան առանց
@@ -121,6 +122,7 @@ make build     # dist/ (անհրաժեշտ է duckdb, այն տալիս է `uv r
 [arm-tax-major](https://github.com/opendataam/arm-tax-major) ·
 [arm-statbank-db](https://github.com/opendataam/arm-statbank-db) ·
 [arm-yerevan-budget](https://github.com/opendataam/arm-yerevan-budget) ·
+[arm-reg-budgets](https://github.com/opendataam/arm-reg-budgets) ·
 [arm-meteomonitoring-reports](https://meteomonitoring.am/web/information-platform/publications) ·
 [Data Armenia](https://github.com/opendataam/arm-dataarmenia) (շրջանների, համայնքների և քաղաքների պրոֆիլներ)
 

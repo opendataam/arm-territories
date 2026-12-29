@@ -55,6 +55,7 @@ Links:
 | `links/arm-meteomonitoring-reports.csv` | City aggregates of the air-monitoring report | 1:1 |
 | `links/arm-statbank-db.csv` | Armenian labels of the dimensions "administrative regions" (Yerevan) and "urban areas" of Armstat's Statbank tables | 1:1 for the 12 districts, 48 cities and Yerevan; Statbank writes "Նոր - Նորք", "Նոր-Հաճն" |
 | `links/arm-yerevan-budget.csv` | `district_code` of the Yerevan city budget | 1:1 for the 12 districts; `municipality` is the city hall without the districts |
+| `links/arm-reg-budgets.csv` | `community_id` of the reports on community budgets published by the marz administrations | Every community at least once; Ani also stands under "Maralik" and Nairi under "Yeghvard" (one side of the budget each); Khoy until 2025 |
 
 The codes are those of [`arm-statistics`](https://github.com/opendataam/arm-statistics) (`series/territories.toml`),
 from which the directory was seeded: Armstat series link to it without a mapping table.
@@ -130,6 +131,7 @@ takes effect, not from a draft budget.
 [arm-tax-major](https://github.com/opendataam/arm-tax-major) ·
 [arm-statbank-db](https://github.com/opendataam/arm-statbank-db) ·
 [arm-yerevan-budget](https://github.com/opendataam/arm-yerevan-budget) ·
+[arm-reg-budgets](https://github.com/opendataam/arm-reg-budgets) ·
 [arm-meteomonitoring-reports](https://meteomonitoring.am/web/information-platform/publications) ·
 [Data Armenia](https://github.com/opendataam/arm-dataarmenia) (profiles of districts, communities and cities)
 
